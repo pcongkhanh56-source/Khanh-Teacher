@@ -1,0 +1,6 @@
+{
+  "name": "Teacher Fee Manager",
+  "description": "Phần mềm quản lý học sinh, điểm danh, học phí và công nợ dành cho giáo viên dạy thêm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

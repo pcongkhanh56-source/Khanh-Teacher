@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "collection": "users",
+      "permissions": {
+        "read": "request.auth.uid == documentId",
+        "create": "request.auth.uid == documentId",
+        "update": "request.auth.uid == documentId",
+        "delete": "false"
+      }
+    },
+    {
+      "collection": "classes",
+      "permissions": {
+        "read": "request.auth.uid == resource.data.userId",
+        "create": "request.auth.uid == request.resource.data.userId",
+        "update": "request.auth.uid == resource.data.userId && request.auth.uid == request.resource.data.userId",
+        "delete": "request.auth.uid == resource.data.userId"
+      }
+    },
+    {
+      "collection": "students",
+      "permissions": {
+        "read": "request.auth.uid == resource.data.userId",
+        "create": "request.auth.uid == request.resource.data.userId",
+        "update": "request.auth.uid == resource.data.userId && request.auth.uid == request.resource.data.userId",
+        "delete": "request.auth.uid == resource.data.userId"
+      }
+    },
+    {
+      "collection": "attendance",
+      "permissions": {
+        "read": "request.auth.uid == resource.data.userId",
+        "create": "request.auth.uid == request.resource.data.userId",
+        "update": "request.auth.uid == resource.data.userId && request.auth.uid == request.resource.data.userId",
+        "delete": "request.auth.uid == resource.data.userId"
+      }
+    },
+    {
+      "collection": "fees",
+      "permissions": {
+        "read": "request.auth.uid == resource.data.userId",
+        "create": "request.auth.uid == request.resource.data.userId",
+        "update": "request.auth.uid == resource.data.userId && request.auth.uid == request.resource.data.userId",
+        "delete": "request.auth.uid == resource.data.userId"
+      }
+    }
+  ]
+}
